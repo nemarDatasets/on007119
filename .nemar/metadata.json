@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iEEG_comprehensive_HFA_model_part3",
-  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during non-REM sleep from patients undergoing clinical monitoring. It is part 3 of a series supporting a comprehensive high-frequency activity (HFA) model, and the data underlie the associated Hatano et al. study (in press).",
+  "description": "This dataset contains intracranial EEG (iEEG) recordings acquired during non-REM sleep from patients undergoing invasive monitoring. It was collected to support the development of a comprehensive high-frequency activity (HFA) model, as used in Hatano et al. (in press). Data are organized in BIDS format, with channel tables aligned to the data file headers.",
   "methods_description": "Intracranial EEG data were recorded during non-REM sleep using implanted electrodes from patients undergoing clinical monitoring for epilepsy. Recordings were obtained from multiple clinical centers: Wayne State University (Detroit, USA), Tohoku University (Sendai, Japan), and the National Center of Neurology and Psychiatry (Tokyo, Japan). Data were processed and analyzed to extract high-frequency activity features for comprehensive neural oscillation modeling.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -31,15 +31,20 @@
       "term": "iEEG"
     },
     {
-      "term": "high-frequency activity"
+      "term": "non-REM sleep"
     },
     {
-      "term": "non-REM sleep"
+      "term": "high-frequency activity"
     },
     {
       "term": "Electrocorticography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     }
   ],
   "related_identifiers": [
@@ -87,10 +92,6 @@
     },
     {
       "funder_name": "Japan Society for the Promotion of Science",
-      "award_number": "202560576"
-    },
-    {
-      "funder_name": "Japan Society for the Promotion of Science",
       "award_number": "202560628"
     },
     {
@@ -114,8 +115,7 @@
     ".edf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "b6c6d3ab5d66d03a6940a4d70bf8012569dff1addbd5d788cb9b341b22fa2bc0"
+  "source_hash": "dcc4db0d935777ad7e4f52ff330cebae402b501be8d4c9fa795ef83ae9b0f159"
 }
